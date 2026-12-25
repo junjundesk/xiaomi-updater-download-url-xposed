@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="false"
+        android:hasCode="true"
+        android:label="系统更新下载链接 Hook">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="系统更新界面检测到更新时，自动复制更新包下载链接并 Toast" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>

@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android / IDE
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Logs & signing secrets
+*.log
+*.jks
+*.keystore
+keystore.properties
+
+# Local work notes (not part of the public repository)
+PROGRESS.md
